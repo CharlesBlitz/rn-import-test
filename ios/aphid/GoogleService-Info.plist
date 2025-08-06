@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1087066125394-9nstbsq93fmnog3kokc8c3csbbuao48b.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1087066125394-9nstbsq93fmnog3kokc8c3csbbuao48b</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>1087066125394-ao4fqdf4pvo2f8q3988v852danofad41.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAuTsT4aFsVzQ3J-nX2QUBueA4B-c1E6EI</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1087066125394</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.aphid.bot-mobile</string>
+	<key>PROJECT_ID</key>
+	<string>aphid-staging</string>
+	<key>STORAGE_BUCKET</key>
+	<string>aphid-staging.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1087066125394:ios:a211be4b8e96c730dfdb8b</string>
+	<key>DATABASE_URL</key>
+	<string>https://aphid-staging-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>

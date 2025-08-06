@@ -1,0 +1,27 @@
+import {
+  FIREBASE_API_KEY,
+  FIREBASE_AUTH_DOMAIN,
+  FIREBASE_PROJECT_ID,
+  GOOGLE_APP_IOS_CLIENT_ID,
+  GOOGLE_APP_ANDROID_CLIENT_ID,
+  // BASE_URL,
+} from '@env';
+
+const BASE_URL = 'https://apidev.aphid.com/v1/';
+export default __DEV__
+  ? {
+      FIREBASE_API_KEY,
+      FIREBASE_AUTH_DOMAIN,
+      FIREBASE_PROJECT_ID,
+      GOOGLE_APP_IOS_CLIENT_ID,
+      GOOGLE_APP_ANDROID_CLIENT_ID,
+      BASE_URL,
+    }
+  : {
+      FIREBASE_API_KEY,
+      FIREBASE_AUTH_DOMAIN,
+      FIREBASE_PROJECT_ID,
+      GOOGLE_APP_IOS_CLIENT_ID,
+      GOOGLE_APP_ANDROID_CLIENT_ID,
+      BASE_URL,
+    };

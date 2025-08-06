@@ -1,0 +1,91 @@
+{
+  "project_info": {
+    "project_number": "1087066125394",
+    "firebase_url": "https://aphid-staging-default-rtdb.firebaseio.com",
+    "project_id": "aphid-staging",
+    "storage_bucket": "aphid-staging.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087066125394:android:2deb1226abe44cb9dfdb8b",
+        "android_client_info": {
+          "package_name": "com.aphid.bot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1087066125394-d1b8rshhe081tcb5ioltabcplfa26r4s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBODY80Qnzo-302alF2-wBvHoAioUvAXQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1087066125394-2dgg9jirjgq90pcr0pi4l9i42djj39jf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1087066125394-9nstbsq93fmnog3kokc8c3csbbuao48b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aphid.bot-mobile"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087066125394:android:2f784bc8a7247cccdfdb8b",
+        "android_client_info": {
+          "package_name": "com.aphid.botmobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1087066125394-0fpujp2p4llnj5o1g4trp0305vv6lk2u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aphid.botmobile",
+            "certificate_hash": "de3f544601de3dcdb3550f2e575abf08b56c544d"
+          }
+        },
+        {
+          "client_id": "1087066125394-d1b8rshhe081tcb5ioltabcplfa26r4s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBODY80Qnzo-302alF2-wBvHoAioUvAXQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1087066125394-2dgg9jirjgq90pcr0pi4l9i42djj39jf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1087066125394-9nstbsq93fmnog3kokc8c3csbbuao48b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aphid.bot-mobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
